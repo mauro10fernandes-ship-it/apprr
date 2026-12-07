@@ -354,7 +354,7 @@
 
       <div class="how">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="#1faa55" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
-        <p><strong>Como pedir:</strong> escolha o produto, toque no tamanho da porção — <strong>50g, 100g ou 200g</strong> — ou em <strong>Garrafa</strong> no mel e no melado, e o WhatsApp abre com a mensagem do pedido já pronta. É só enviar.</p>
+        <p><strong>Como pedir:</strong> escolha o produto, toque no tamanho da porção — <strong>50g, 100g ou 200g</strong> —, em <strong>Garrafa</strong> no mel e no melado ou em <strong>Pedir</strong> nos queijos e requeijões, e o WhatsApp abre com a mensagem do pedido já pronta. É só enviar.</p>
       </div>
 
       <div id="catalog"></div>
@@ -397,7 +397,8 @@
         { id: "castanhas", label: "Castanhas e nozes" },
         { id: "frutas", label: "Frutas desidratadas" },
         { id: "biscoitos", label: "Biscoitos e doces" },
-        { id: "mel", label: "Mel e derivados" }
+        { id: "mel", label: "Mel e derivados" },
+        { id: "queijos", label: "Queijos e requeijão" }
       ];
 
       var PRODUCTS = [
@@ -410,6 +411,12 @@
         { name: "Avelã", cat: "castanhas", img: "avela", alt: "Avelãs com casca em uma tigela de madeira" },
         { name: "Amêndoas", cat: "castanhas", img: "amendoas", alt: "Amêndoas em uma tigelinha e espalhadas sobre a mesa" },
         { name: "Amendoim", cat: "castanhas", img: "amendoim", alt: "Amendoins torrados em uma tigela escura" },
+        { name: "Pistache", cat: "castanhas", img: "pistache", alt: "Pistaches com casca em uma tigela de madeira" },
+        { name: "Semente de abóbora", cat: "castanhas", img: "semente-abobora", alt: "Sementes de abóbora torradas em tigelinhas" },
+        { name: "Amêndoas laminadas", cat: "castanhas", img: "amendoas-laminadas", alt: "Amêndoas laminadas em lâminas finas em uma tigela" },
+        { name: "Nozes pecã", cat: "castanhas", img: "nozes-peca", alt: "Nozes pecã em uma tigela de madeira sobre fundo escuro" },
+        { name: "Mix de castanhas", cat: "castanhas", img: "mix-castanhas", alt: "Mix de castanhas e nozes variadas em tigelas" },
+        { name: "Granola zero", cat: "castanhas", img: "granola-zero", alt: "Granola crocante com castanhas e sementes em uma tigela de madeira" },
         { name: "Abacaxi desidratado", cat: "frutas", img: "abacaxi", alt: "Fatias de abacaxi desidratado empilhadas" },
         { name: "Banana desidratada", cat: "frutas", img: "banana", alt: "Chips de banana desidratada em um prato de madeira" },
         { name: "Cupuaçu desidratado", cat: "frutas", img: "cupuacu", alt: "Pedaços de cupuaçu desidratado ao lado da fruta aberta" },
@@ -420,14 +427,22 @@
         { name: "Tâmara", cat: "frutas", img: "tamara", alt: "Tâmaras em uma tigela sobre mesa de madeira" },
         { name: "Ameixa", cat: "frutas", img: "ameixa", alt: "Ameixas secas em uma tigelinha de pedra" },
         { name: "Uva-passa", cat: "frutas", img: "uva-passa", alt: "Uvas-passas em uma tigelinha de madeira" },
+        { name: "Graberry", cat: "frutas", img: "graberry", alt: "Graberry (cranberry) desidratado em uma tigelinha com colher de madeira" },
+        { name: "Mix de legumes", cat: "frutas", img: "mix-legumes", alt: "Mix de legumes desidratados coloridos em fatias crocantes" },
         { name: "Biscoito margaridas", cat: "biscoitos", img: "margaridas", alt: "Biscoitos amanteigados em formato de flor, as margaridas" },
         { name: "Biscoito de queijo", cat: "biscoitos", img: "biscoito-queijo", alt: "Biscoitinhos de queijo dourados em uma tigela" },
         { name: "Biscoito de nata com coco", cat: "biscoitos", img: "biscoito-nata-coco", alt: "Biscoitos de coco empilhados em um prato" },
         { name: "Barrinha de cacau 70%", cat: "biscoitos", img: "barrinha-cacau", alt: "Pedaços de chocolate amargo 70% cacau com grãos de cacau" },
         { name: "Rapadura", cat: "biscoitos", img: "rapadura", alt: "Blocos de rapadura sobre madeira" },
+        { name: "Casadinho", cat: "biscoitos", img: "casadinho", alt: "Biscoitos casadinho recheados com goiabada em uma travessa" },
         { name: "Mel de abelha", cat: "mel", img: "mel", alt: "Pote de mel de abelha com mel escorrendo de uma colher de mel", bottle: true },
         { name: "Milho torrado com mel", cat: "mel", img: "milho", alt: "Milho torrado em uma tigela sobre mesa azul" },
-        { name: "Melado de cana", cat: "mel", img: "melado", alt: "Pote de melado de cana escuro com pedaços de cana ao lado", bottle: true }
+        { name: "Melado de cana", cat: "mel", img: "melado", alt: "Pote de melado de cana escuro com pedaços de cana ao lado", bottle: true },
+        { name: "Queijos desidratados", cat: "queijos", img: "queijos-desidratados", alt: "Chips crocantes de queijo desidratado em uma tigelinha de madeira" },
+        { name: "Queijo meia cura", cat: "queijos", img: "queijo-meia-cura", alt: "Pedaços de queijo meia cura amarelo sobre um prato", unit: true },
+        { name: "Queijo minas fresco", cat: "queijos", img: "queijo-minas-fresco", alt: "Queijo minas fresco branco com fatias cortadas sobre uma tábua", unit: true },
+        { name: "Requeijão", cat: "queijos", img: "requeijao", alt: "Pote de vidro de requeijão cremoso com uma colherada ao lado de uma fatia de pão", unit: true },
+        { name: "Requeijão com a raspa", cat: "queijos", img: "requeijao-raspa", alt: "Bloco de requeijão com a raspa do tacho e uma fatia cortada sobre uma tábua", unit: true }
       ];
 
       function waLink(product, grams) {
@@ -437,6 +452,11 @@
 
       function waBottleLink(product) {
         var msg = "Olá! Gostaria de fazer um pedido de 1 garrafa de " + product + ".";
+        return "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(msg);
+      }
+
+      function waUnitLink(product) {
+        var msg = "Olá! Gostaria de fazer um pedido de " + product + ".";
         return "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(msg);
       }
 
@@ -488,11 +508,27 @@
           body.appendChild(h3);
           var ask = document.createElement("p");
           ask.className = "ask";
-          ask.textContent = p.bottle ? "Toque para pedir a garrafa no WhatsApp:" : "Toque na porção para pedir no WhatsApp:";
+          ask.textContent = p.bottle ? "Toque para pedir a garrafa no WhatsApp:" : (p.unit ? "Toque para pedir no WhatsApp:" : "Toque na porção para pedir no WhatsApp:");
           body.appendChild(ask);
           var portions = document.createElement("div");
-          portions.className = p.bottle ? "portions single" : "portions";
-          if (p.bottle) {
+          portions.className = (p.bottle || p.unit) ? "portions single" : "portions";
+          if (p.unit) {
+            var ua = document.createElement("a");
+            ua.className = "portion";
+            ua.href = waUnitLink(p.name);
+            ua.target = "_blank";
+            ua.rel = "noopener";
+            ua.setAttribute("aria-label", "Pedir " + p.name + " pelo WhatsApp");
+            var ugs = document.createElement("span");
+            ugs.className = "g";
+            ugs.textContent = "Pedir";
+            var ulbl = document.createElement("span");
+            ulbl.className = "lbl";
+            ulbl.textContent = "WhatsApp";
+            ua.appendChild(ugs);
+            ua.appendChild(ulbl);
+            portions.appendChild(ua);
+          } else if (p.bottle) {
             var ba = document.createElement("a");
             ba.className = "portion";
             ba.href = waBottleLink(p.name);

@@ -1,7 +1,7 @@
 /* R.R Castanhas & Cia — service worker
    Caminhos relativos ao escopo (pasta onde este arquivo está, ao lado do index.html).
    Cache básico: abre rápido e funciona offline depois da primeira visita. */
-var CACHE_NAME = "rr-castanhas-v1";
+var CACHE_NAME = "rr-castanhas-v2";
 
 var CORE_ASSETS = [
   "./",
@@ -38,7 +38,21 @@ var CORE_ASSETS = [
   "./assets/img/nozes.jpg",
   "./assets/img/rapadura.jpg",
   "./assets/img/tamara.jpg",
-  "./assets/img/uva-passa.jpg"
+  "./assets/img/uva-passa.jpg",
+  "./assets/img/pistache.jpg",
+  "./assets/img/semente-abobora.jpg",
+  "./assets/img/graberry.jpg",
+  "./assets/img/mix-legumes.jpg",
+  "./assets/img/mix-castanhas.jpg",
+  "./assets/img/casadinho.jpg",
+  "./assets/img/amendoas-laminadas.jpg",
+  "./assets/img/granola-zero.jpg",
+  "./assets/img/nozes-peca.jpg",
+  "./assets/img/queijos-desidratados.jpg",
+  "./assets/img/queijo-meia-cura.jpg",
+  "./assets/img/queijo-minas-fresco.jpg",
+  "./assets/img/requeijao.jpg",
+  "./assets/img/requeijao-raspa.jpg"
 ];
 
 self.addEventListener("install", function (event) {
